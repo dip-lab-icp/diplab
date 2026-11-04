@@ -1,5 +1,6 @@
 import { ExternalLink } from 'lucide-react'
 import PageHeader from '../components/PageHeader'
+import GoogleScholarIcon from '../components/GoogleScholarIcon'
 import { OrgProfileCards } from '../components/OrgLinks'
 import { asset, MAPS_URL } from '../lib/site'
 import { principalInvestigator } from '../data/members'
@@ -125,7 +126,8 @@ export default function About() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full border border-navy/15 px-6 py-3 text-sm font-semibold text-navy hover:border-brand hover:text-brand"
                   >
-                    Google Scholar
+                    <GoogleScholarIcon size={16} />
+                    <span>Google Scholar</span>
                     <ExternalLink size={15} />
                   </a>
                 </div>
