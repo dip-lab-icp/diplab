@@ -75,7 +75,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/92 to-navy/70" />
         <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
 
-        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 md:grid-cols-[1.15fr_0.85fr] md:py-28 lg:px-8">
+        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 md:grid-cols-[2fr_1fr] md:py-28 lg:px-8">
           <div>
             <h1 className="font-heading text-4xl font-bold leading-[1.08] tracking-tight md:text-6xl">
               Digital Image Processing Laboratory

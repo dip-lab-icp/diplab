@@ -176,6 +176,15 @@ export const alumni = [
     github: '',
   },
   {
+    name: 'Abdul Malik Badshah',
+    designation: 'PhD Student, ECE, University of Missouri-Kansas City (UMKC)',
+    batch: 'BS CS 2010 - 2014',
+    education: 'MS: Sejong University, South Korea',
+    scholar: 'https://scholar.google.com/citations?user=SK9MDusAAAAJ&hl=en',
+    website: '',
+    github: '',
+  },
+  {
     name: 'Muhammad Irfan',
     designation: 'PhD Candidate, University of Michigan, USA',
     batch: 'BS (Islamia College Peshawar)',

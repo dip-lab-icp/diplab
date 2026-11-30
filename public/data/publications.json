@@ -1,5 +1,15 @@
 [
   {
+    "title": "Failure-Tolerant Activity Recognition for Energy Efficient Consumer Wearable Devices",
+    "authors": "Wajahat Ullah, Shehzad Ali, Boubiche Djallel Eddine, Mohammad Hijji, Abdellah Chehri, Muhammad Sajjad, Khan Muhammad",
+    "venue": "IEEE Transactions on Consumer Electronics",
+    "publisher": "IEEE",
+    "year": 2026,
+    "date": "November 10, 2026",
+    "doi": "10.1109/TCE.2026.3751816",
+    "pdfUrl": "https://ieeexplore.ieee.org/abstract/document/11782850/"
+  },
+  {
     "title": "NeuroShield-IoE: A Cognitive, Quantum-Resilient, and Self-Evolving Cybersecurity Framework for the Internet of Energy",
     "authors": "Shehzad Ali, Imran Nawar, Ik Hyun Lee, Muhammad Sajjad, Aziz Alotaibi, Victor Hugo C de Albuquerque, Khan Muhammad",
     "venue": "IEEE Network",

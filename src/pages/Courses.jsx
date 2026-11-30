@@ -6,7 +6,7 @@ const courses = [
     title: 'Digital Image Processing',
     description:
       'Explore the foundations and practical techniques for analyzing, enhancing, and understanding digital images.',
-    topics: ['Image enhancement', 'Image analysis', 'Computer vision'],
+    topics: ['filters/kernels', 'Image enhancement', 'Computer vision'],
     repositories: [
       {
         name: 'Digital Image Processing',
@@ -17,7 +17,7 @@ const courses = [
   {
     title: 'Data Visualization',
     description:
-      'Learn to turn data into clear visual representations that support exploration, communication, and insight.',
+      'Learn to turn data into clear visual representations for clear communication, and insight.',
     topics: ['Visual encoding', 'Data exploration', 'Information design'],
     repositories: [
       {
@@ -36,17 +36,13 @@ const courses = [
         name: 'Deep Learning',
         href: 'https://github.com/qazimsajjad/Deep-Learning-Course',
       },
-      {
-        name: 'Artificial Intelligence',
-        href: 'https://github.com/ImranNawar/artificial-intelligence-course',
-      },
     ],
   },
   {
     title: 'Information Retrieval',
     description:
       'Understand how information is represented, indexed, and retrieved to answer user queries effectively.',
-    topics: ['Search and ranking', 'Indexing', 'Retrieval models'],
+    topics: ['CBIR', 'Indexing', 'Retrieval models'],
     repositories: [
       {
         name: 'Information Retrieval',
@@ -70,8 +66,7 @@ export default function Courses() {
           <p className="section-kicker">Our expertise</p>
           <h2 className="section-heading">Learn with DIP Lab</h2>
           <p className="mt-4 leading-relaxed text-muted">
-            Browse course repositories for learning materials and code. Lecture
-            links will be added when they are available.
+            Browse course repositories for learning materials and code.
           </p>
         </div>
 
