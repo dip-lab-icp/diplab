@@ -29,7 +29,7 @@ export default function Members() {
       <PageHeader
         kicker="People"
         title="Lab members"
-        description="Researchers, assistants, and alumni working on computer vision, deep learning, and intelligent visual systems at DIP Lab."
+        description=""
       />
 
       {/* Principal Investigator */}
@@ -55,8 +55,7 @@ export default function Members() {
               <p className="mt-1 text-sm text-muted">{principalInvestigator.affiliation}</p>
               <p className="mt-4 text-sm leading-relaxed text-ink/80">
                 Founder and Head of the Digital Image Processing Lab at Islamia College
-                Peshawar. Leading research in computer vision, medical image analysis, video
-                summarization, and multimodal deep learning.
+                Peshawar.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 {principalInvestigator.website && (
@@ -95,9 +94,9 @@ export default function Members() {
             <div>
               <p className="section-kicker">Team</p>
               <h2 className="section-heading">Research assistants</h2>
-              <p className="mt-2 text-sm text-muted">
+              {/* <p className="mt-2 text-sm text-muted">
                 Graduate and undergraduate researchers actively contributing to DIP Lab projects.
-              </p>
+              </p> */}
             </div>
             <span className="self-start rounded-full bg-brand/10 px-3.5 py-1 text-xs font-semibold text-brand sm:self-auto">
               {researchAssistants.length} Researchers

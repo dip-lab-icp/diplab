@@ -11,6 +11,7 @@ export default function About() {
     { name: 'USA', flag: '🇺🇸' },
     { name: 'UK', flag: '🇬🇧' },
     { name: 'UAE', flag: '🇦🇪' },
+    { name: 'Saudi Arabia', flag: 'S🇦' },
     { name: 'Australia', flag: '🇦🇺' },
     { name: 'Canada', flag: '🇨🇦' },
     { name: 'Spain', flag: '🇪🇸' },
@@ -39,7 +40,7 @@ export default function About() {
     <div>
       <PageHeader
         kicker="About"
-        title="A computer vision laboratory at Islamia College Peshawar"
+        title="Digital Image Processing Lab at Islamia College Peshawar"
         description="Founded in 2015, DIP Lab conducts research in artificial intelligence, image processing, and visual understanding."
       />
 
@@ -49,11 +50,9 @@ export default function About() {
           <h2 className="section-heading">What we work on</h2>
           <div className="mt-6 space-y-4 text-base leading-relaxed text-ink/80">
             <p>
-              The Digital Image Processing Laboratory is a research laboratory of
-              Islamia College Peshawar, a public-sector university based in Peshawar,
-              Pakistan. Since its founding in 2015, the lab has published in artificial
-              intelligence and computer vision, including medical imaging, autonomous
-              navigation, and surveillance systems.
+              The DIP Lab is a research laboratory of Islamia College Peshawar, a public-sector university based in Peshawar,
+              Pakistan. The lab has published many articles in top-tier venues of artificial
+              intelligence and computer vision.
             </p>
             <p>
               The laboratory also maintains a strong alumni network, with graduates

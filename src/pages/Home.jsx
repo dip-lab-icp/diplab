@@ -81,8 +81,7 @@ export default function Home() {
               Digital Image Processing Laboratory
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
-              An AI and computer vision research group working on medical imaging,
-              autonomous navigation, surveillance, and multimodal vision-language systems.
+              Artificial intelligence and computer vision research group working on autonomous navigation, medical imaging, surveillance systems, smart homes, and multimodal vision-language systems.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link to="/publications" className="btn-primary">
@@ -93,16 +92,6 @@ export default function Home() {
               </Link>
             </div>
           </div>
-{/* 
-          <div className="justify-self-center">
-            <div className="rounded-3xl border border-white/15 bg-white p-5 shadow-card">
-              <img
-                src={asset('images/dip_lab_logo.webp')}
-                alt="DIP Lab logo"
-                className="h-56 w-56 object-contain md:h-64 md:w-64"
-              />
-            </div>
-          </div> */}
         </div>
       </section>
 
@@ -132,15 +121,14 @@ export default function Home() {
           </div>
           <div className="space-y-5 text-base leading-relaxed text-ink/80 md:text-lg">
             <p>
-              The Digital Image Processing Laboratory at Islamia College Peshawar advances
-              research in computer vision, deep learning, and image processing. Since 2015
-              the lab has built a culture of careful experimental work and academic
-              collaboration.
+              The Digital Image Processing (DIP) Lab at Islamia College Peshawar is a 
+              state-of-the-art research lab where both undergraduate and graduate students 
+              are working on different cutting-edge research areas of Artificial Intelligence, specifically in computer vision.
+
             </p>
             <p>
-              Alumni from the group now continue their studies and careers at institutions
-              across multiple countries, while current researchers work on medical image
-              analysis, video understanding, and multimodal AI.
+              Since its inception, the lab has produced prominent researchers in AI. The lab has 
+              a strong alumni network throughout the world working in both academia and industry.
             </p>
             <Link to="/about" className="inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-navy">
               About the lab
@@ -180,11 +168,11 @@ export default function Home() {
           <h2 className="font-heading text-3xl font-bold">{principalInvestigator.name}</h2>
           <p className="mt-2 text-sm text-white/70">{principalInvestigator.role}</p>
           <p className="mt-2 text-sm text-white/70">{principalInvestigator.affiliation}</p>
-          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-white/80 md:text-base">
+          {/* <p className="mt-6 max-w-2xl text-sm leading-relaxed text-white/80 md:text-base">
             Founder of DIP Lab, with research in medical image analysis, video summarization,
             content-based retrieval, and multimodal vision-language models, and active
             collaborations with Sejong University and NTNU.
-          </p>
+          </p> */}
           <Link to="/about" className="btn-primary mt-8">
             Read the full profile
             <ArrowRight size={16} />

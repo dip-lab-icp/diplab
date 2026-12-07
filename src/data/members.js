@@ -6,7 +6,7 @@ export const principalInvestigator = {
   scholarUrl: 'https://scholar.google.com.pk/citations?user=E4-dElIAAAAJ&hl=en',
   image: 'images/Sajjad.jpg',
   biography:
-    'Dr. Muhammad Sajjad is an Associate Professor and Chairman of the Department of Computer Science at Islamia College Peshawar, a public-sector university in Khyber Pakhtunkhwa, Pakistan. He is the Founder and Head of the Digital Image Processing Lab. Previously, he was a leading researcher on the ALAMEDA project at NTNU, Norway. He maintains international research collaborations, particularly with the Intelligent Media Lab at Sejong University in Seoul, South Korea, where he remotely supervises PhD and MS students in computer vision and deep learning, as well as with researchers at NTNU. His research spans medical image analysis, video summarization, content-based retrieval, and multimodal vision-language models. His scholarly profile reports more than 9,554 citations and an h-index of 45.',
+    'Dr. Muhammad Sajjad is an Associate Professor and Chairman of the Department of Computer Science at Islamia College Peshawar, a public-sector university in Khyber Pakhtunkhwa, Pakistan. He is the Founder and Head of the Digital Image Processing Lab. Previously, he was a leading researcher on the ALAMEDA project at NTNU, Norway. He maintains international research collaborations, particularly with the Intelligent Media Lab at Sejong University and VIS2KNOW lab at Sungkyunkwan University, in Seoul, South Korea, where he remotely supervises PhD and MS students in computer vision and deep learning, as well as with researchers at NTNU. His research spans medical image analysis, video summarization, content-based retrieval, and multimodal vision-language models. His scholarly profile reports more than 9,554 citations and an h-index of 45.',
 }
 
 export const researchAssistants = [
@@ -178,7 +178,7 @@ export const alumni = [
   {
     name: 'Abdul Malik Badshah',
     designation: 'PhD Student, ECE, University of Missouri-Kansas City (UMKC)',
-    batch: 'BS CS 2010 - 2014',
+    batch: 'BS CS 2009 - 2013',
     education: 'MS: Sejong University, South Korea',
     scholar: 'https://scholar.google.com/citations?user=SK9MDusAAAAJ&hl=en',
     website: '',

@@ -61,7 +61,7 @@ export default function Publications() {
       <PageHeader
         kicker="Research"
         title="Publications"
-        description="Selected research contributions from DIP Lab in computer vision, intelligent systems, and related fields."
+        description=""
       >
         {publications.length > 0 && (
           <div className="mt-6 flex flex-wrap gap-6 text-sm text-white/80">

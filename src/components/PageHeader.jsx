@@ -12,7 +12,7 @@ export default function PageHeader({ kicker, title, description, children }) {
           {title}
         </h1>
         {description && (
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/75 md:text-lg">
+          <p className="mt-4 max-w-4xl text-base leading-relaxed text-white/75 md:text-lg">
             {description}
           </p>
         )}

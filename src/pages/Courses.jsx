@@ -65,9 +65,9 @@ export default function Courses() {
         <div className="mb-10 max-w-2xl">
           <p className="section-kicker">Our expertise</p>
           <h2 className="section-heading">Learn with DIP Lab</h2>
-          <p className="mt-4 leading-relaxed text-muted">
+          {/* <p className="mt-4 leading-relaxed text-muted">
             Browse course repositories for learning materials and code.
-          </p>
+          </p> */}
         </div>
 
         <div className="grid gap-5 md:grid-cols-2">
@@ -120,7 +120,7 @@ export default function Courses() {
                     </a>
                   ))}
                 </div>
-                <p className="mt-4 text-sm text-muted">Lecture links coming soon.</p>
+                {/* <p className="mt-4 text-sm text-muted">Lecture links coming soon.</p> */}
               </div>
             </article>
           ))}
