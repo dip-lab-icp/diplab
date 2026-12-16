@@ -15,6 +15,7 @@ export const researchAssistants = [
     role: 'Research Assistant',
     batch: 'MS CS 2023 - 2025',
     thesis: 'Weakly Supervised Multimodal Fusion for Violence Detection using Bottleneck Transformer',
+    github: 'https://github.com/BilalMohmand',
   },
   // {
   //   name: 'Imran Nawar',
