@@ -14,7 +14,8 @@ export const researchAssistants = [
     name: 'Bilal Ahmad',
     role: 'Research Assistant',
     batch: 'MS CS 2023 - 2025',
-    thesis: 'Weakly Supervised Multimodal Fusion for Violence Detection using Bottleneck Transformer',
+    thesis: 'Large Language Models (LLMs), Multimodal Learning, Computer Vision',
+    scholar: 'https://scholar.google.com/citations?user=un0SQEcAAAAJ&hl=en',
     github: 'https://github.com/BilalMohmand',
   },
   // {
